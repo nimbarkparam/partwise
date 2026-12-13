@@ -2,6 +2,12 @@
 
 Every change that matters to someone running Partwise lands here, newest first. Loosely Keep a Changelog style, with semantic versioning.
 
+## [Unreleased]
+
+### Added
+
+- A local notification-log recipe that reads events from stdin and appends only the default payload.
+
 ## [0.1.0]
 
 The first public cut. The hard parts work for real.
