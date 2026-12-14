@@ -6,6 +6,8 @@ Every change that matters to someone running Partwise lands here, newest first. 
 
 ### Added
 
+- Direct tests for the shared part clock: overlap, waiting time, critic attempts, open-part status and all three `now` input types (#10).
+
 - A local notification-log recipe that reads events from stdin and appends only the default payload.
 
 ### Changed
