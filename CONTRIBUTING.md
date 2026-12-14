@@ -8,6 +8,7 @@ Want to help? Respect. Here is how to get a PR merged instead of sent back with 
 
 Every rule here maps to code in this tree. They are load-bearing, not decorative.
 
+- **Keep the license header.** New source files start with `SPDX-License-Identifier: AGPL-3.0-only` in the language's comment form, followed by a copyright line. Put it on line 2 after a shebang or doctype. Check with `node tests/hygiene/spdx-header.mjs`.
 - **Local only.** No telemetry, no update check, no remote fetch, no remote font or script. The one thing allowed to call out is the optional notify hook: a webhook or a local command the user sets up, off by default ([docs/NOTIFY.md](docs/NOTIFY.md), `tools/lib/notify.mjs`). A PR that adds a remote call does not land, however good the vibes.
 - **The guard stays on and fails closed.** The guard hook sits in front of every tool call of a run Partwise starts. Bad input, a crash or a timeout means the call is denied (`tools/hooks/pretooluse-guard.mjs`, tested in `tests/guard/guard-hook.mjs`). No off switch, no allow-on-error path, no special case for your favorite command.
 - **One sign-in per person.** A run uses the user's own Claude Code sign-in exactly as their environment has it. Partwise never reads, copies or writes a sign-in file, and never injects a token (`tools/lib/run-env.mjs`, `tests/core/run-env.mjs`).

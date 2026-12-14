@@ -6,6 +6,7 @@ Every change that matters to someone running Partwise lands here, newest first. 
 
 ### Added
 
+- A source-header hygiene check with planted self-tests, so new source files keep their SPDX license line (#11).
 - A local notification-log recipe that reads events from stdin and appends only the default payload.
 
 ### Changed
